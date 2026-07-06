@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fusion Manage Global Demo Switcher</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="popup-body">
+  <div class="popup-container">
+    <div class="popup-header">
+      <div class="popup-logo">
+        <img src="icons/icon48.png" width="32" height="32" alt="" />
+      </div>
+      <div class="popup-title">Fusion Manage<br/><span class="popup-title-sub">Global Demo Switcher</span></div>
+    </div>
+
+    <div class="popup-status-row">
+      <span class="status-dot" id="statusDot"></span>
+      <span class="status-text" id="statusText">Checking...</span>
+    </div>
+
+    <div class="popup-section-label">DISPLAY LANGUAGE</div>
+    <div class="lang-buttons" id="langButtons">
+      <button class="lang-btn" data-lang="original" id="btn-original">
+        <span class="lang-btn-icon flag-icon flag-original" aria-hidden="true"></span>
+        <span class="lang-btn-label">Original</span>
+      </button>
+      <button class="lang-btn" data-lang="ja" id="btn-ja">
+        <span class="lang-btn-icon flag-icon flag-jp" aria-hidden="true"></span>
+        <span class="lang-btn-label">日本語</span>
+      </button>
+      <button class="lang-btn" data-lang="ko" id="btn-ko">
+        <span class="lang-btn-icon flag-icon flag-ko" aria-hidden="true"></span>
+        <span class="lang-btn-label">한국어</span>
+      </button>
+      <button class="lang-btn" data-lang="de" id="btn-de">
+        <span class="lang-btn-icon flag-icon flag-de" aria-hidden="true"></span>
+        <span class="lang-btn-label">Deutsch</span>
+      </button>
+    </div>
+
+    <div class="popup-section-label">HEADER SWITCHER</div>
+    <div class="setting-row" id="inlineSwitcherSetting">
+      <div class="setting-copy">
+        <div class="setting-title">Show header dropdown</div>
+        <div class="setting-help">Display the language selector inside Fusion Manage.</div>
+      </div>
+      <label class="toggle-switch" for="inlineSwitcherToggle">
+        <input type="checkbox" id="inlineSwitcherToggle" checked />
+        <span class="toggle-slider" aria-hidden="true"></span>
+      </label>
+    </div>
+
+    <div class="popup-section-label">DEBUG INFO</div>
+    <div class="debug-panel" id="debugPanel">
+      <div class="debug-row">
+        <span class="debug-label">Active language</span>
+        <span class="debug-value" id="dbgLang">—</span>
+      </div>
+      <div class="debug-row">
+        <span class="debug-label">Translated</span>
+        <span class="debug-value debug-green" id="dbgTranslated">—</span>
+      </div>
+      <div class="debug-row">
+        <span class="debug-label">Skipped (protected)</span>
+        <span class="debug-value debug-orange" id="dbgSkipped">—</span>
+      </div>
+      <div class="debug-row">
+        <span class="debug-label">Frame type</span>
+        <span class="debug-value" id="dbgFrame">—</span>
+      </div>
+    </div>
+
+    <div class="popup-footer">
+      v1.1.16 · Global Demo Switcher · No data is modified
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

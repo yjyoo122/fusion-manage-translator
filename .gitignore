@@ -1,0 +1,15 @@
+# Local Claude Code settings — not for distribution
+.claude/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Icon preview (working file, not shipped)
+icons/icon-preview.png
