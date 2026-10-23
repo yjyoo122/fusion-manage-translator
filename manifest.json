@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Fusion Manage Global Demo Switcher",
-  "version": "1.1.16",
+  "version": "1.2.0",
   "description": "Bright, demo-safe language switcher for Autodesk Fusion Manage. Translates UI labels only — no data is written back.",
   "permissions": [
     "storage",

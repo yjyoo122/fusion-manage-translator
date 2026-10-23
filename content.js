@@ -58,7 +58,7 @@ const GLOSSARY_JA = {
   "Current State": "現在のステータス",
   "Flag": "フラグ",
   "Duration (days)": "期間（日）",
-  "Priority": "優先度",
+"Priority": "優先度 (Priority)",
   "Number": "番号",
   "Title": "タイトル",
   "Description": "説明",
@@ -316,7 +316,6 @@ const GLOSSARY_JA = {
 "Depends On": "依存元",
 "Start After": "開始後",
 "Finish Until": "完了期限",
-"Priority": "優先度",
 "Team": "チーム",
 "Users": "ユーザー",
 "Reviewer": "レビュアー",
@@ -1002,11 +1001,6 @@ const GLOSSARY_JA = {
 "Approve for Disposition": "処置判定を承認",
 "Reminder notifications are sent every 3 days automatically 5 times. After 20 days, the process is returned automatically.": "リマインダー通知は3日ごとに自動送信され、最大5回送信されます。20日後、プロセスは自動的に差し戻されます。",
 
-
-
-
-
-
 "CAPA": "是正・予防処置 (CAPA)",
 "Corrective Action": "是正処置 (Corrective Action)",
 "Preventive Action": "予防処置 (Preventive Action)",
@@ -1037,6 +1031,506 @@ const GLOSSARY_JA = {
 
 "CAPA In Progress": "CAPA 対応中",
 "CAPA Complete": "CAPA 完了",
+
+
+"Sub Requirements": "サブ要件 (Sub Requirements)",
+"Parent Requirements": "親要件 (Parent Requirements)",
+"Implemented By": "実装元",
+"All Validation Test Results": "全検証テスト結果",
+
+"Related Specification": "関連仕様",
+"Graphics": "画像・図",
+"KPIs & Latest Validation": "KPI と最新検証",
+"Cost & Effort": "コスト・工数",
+"Validation": "検証",
+
+"Keyword": "キーワード",
+
+"Reference Alerts": "参照アラート (Reference Alerts)",
+"Validation Status": "検証ステータス",
+"Validation Date": "検証日",
+"Validation Process": "検証プロセス",
+"Requirement KPIs": "要件 KPI",
+
+"Risk": "リスク",
+"Difficulty": "難易度",
+
+"Labor Cost": "人件費・労務費 (Labor Cost)",
+"Material Cost": "材料費",
+"Tooling Cost": "治工具費 (Tooling Cost)",
+"Assumptions": "前提条件",
+
+"Dependencies": "依存関係",
+
+"Test Procedure": "テスト手順",
+"Expected Result": "期待結果",
+"Success Criteria": "成功基準",
+
+"Descriptor": "記述子",
+
+
+"Requirement Approval": "要件承認 (Requirement Approval)",
+"Affected Requirements": "影響対象要件 (Affected Requirements)",
+"Approval Flow": "承認フロー",
+"Approval": "承認",
+
+"Internal Approver": "内部承認者",
+"Approval Date Internal Review": "内部レビュー承認日",
+"Change Reason": "変更理由",
+"Approver": "承認者",
+"Target Date": "目標日",
+"Approval Date": "承認日",
+"Internal Review": "内部レビュー",
+
+"Define": "定義 (Define)",
+"Submit for review": "レビューに提出",
+"Request External Review": "外部レビューを依頼",
+"External Review": "外部レビュー",
+"External Approval": "外部承認",
+"Return to Definition": "定義に差し戻し",
+"Reject": "却下",
+"Released": "リリース済み",
+"Approve": "承認",
+
+"Requirement Validation": "要件検証 (Requirement Validation)",
+"Steps": "ステップ",
+"Related Processes": "関連プロセス",
+"Summary": "サマリー",
+
+"Equipment Required": "必要機器",
+"Special Instructions": "特記事項 (Special Instructions)",
+"Final Result": "最終結果",
+"Current State": "現在のステータス",
+
+"Schedule & Responsibility": "スケジュール・担当",
+"Assignee": "担当者",
+"Target Completion Date": "目標完了日",
+"Actual Completion Date": "実績完了日",
+"Preparation": "準備",
+"Execution": "実行",
+"Reporting": "報告",
+
+"Test Run Images": "テスト実行画像",
+"Closing & Results": "クローズ・結果",
+"Result": "結果",
+"Repetition": "繰り返し回数",
+"Repetition Required": "再実施要否",
+"Repetition Date": "再実施日",
+"Next Validation": "次回検証",
+
+"Acknowledgement": "受領確認 (Acknowledgement)",
+"Requested": "依頼済み",
+"Submit for acknowledgement": "受領確認に提出",
+"Acknowledge": "受領確認",
+
+"Base Requirement": "基準要件",
+"Related Requirements": "関連要件",
+"Previous Result": "前回結果",
+
+"Planning": "計画中",
+"Assign": "割り当て",
+"Finish Preparation": "準備完了",
+"Finish Execution": "実行完了",
+"Complete": "完了",
+
+
+
+"Requirement Specification": "要件仕様 (Requirement Specification)",
+"Requirements Counter": "要件数 (Requirements Counter)",
+"Top Level Requirement": "トップレベル要件 (Top Level Requirement)",
+"Customer": "顧客",
+
+"Draft / Update": "ドラフト / 更新",
+"Active": "アクティブ",
+"Set Active": "アクティブに設定",
+"Disable to allow for updates": "更新を可能にするため無効化",
+"Update Duration & Timeline": "期間とタイムラインを更新",
+"Timeline will be updated automatically when setting a template to status Active": "テンプレートをアクティブ状態に設定すると、タイムラインは自動的に更新されます。",
+
+"Decisions": "決定事項",
+"Group Name": "グループ名",
+"Business Unit": "事業部門",
+"Internal Approvers": "内部承認者",
+"External Approvers": "外部承認者",
+
+"Reference Specification Data": "参照仕様データ (Reference Specification Data)",
+"Filename": "ファイル名",
+"Version": "バージョン",
+"Date Received": "受領日",
+"Sent By": "送信者",
+
+"Decision": "決定",
+"Rationale": "判断根拠 (Rationale)",
+"Progress": "進捗",
+"Category": "カテゴリ",
+
+
+
+"Expected Improvement": "期待される改善効果 (Expected Improvement)",
+"External Reference": "外部参照",
+"Proposed Actions": "次のアクション案",
+"Known Risks": "既知リスク",
+"Feasibility": "実現可能性 (Feasibility)",
+"Note": "ノート",
+"Team": "チーム",
+"Idea Status": "アイデアステータス",
+
+"Related Ideas": "関連アイデア",
+"Similar": "類似",
+"Related": "関連",
+"Conflicting": "Conflicting",
+"Strategic Fit": "戦略適合性 (Strategic Fit)",
+"Market Attractiveness": "市場魅力度",
+"Innovation": "革新性 (Innovation)",
+"Cost Savings": "コスト削減",
+"Score": "スコア",
+
+"Total Score": "総合スコア",
+"Score Flag": "スコアフラグ",
+"Time To Market": "市場投入までの期間 (Time To Market)",
+"Estimated Investment": "想定投資額",
+"Analysis Remarks": "分析備考 (Analysis Remarks)",
+"Idea Refinement": "アイデア具体化 (Idea Refinement)",
+"Voting Users (addtl.)": "追加投票者",
+
+"Voting": "投票",
+"Votes Graph": "投票グラフ",
+"Total Votes": "総投票数",
+"Likes": "いいね",
+"Votes Left": "残り投票数",
+"No voting yet": "まだ投票はありません",
+
+"Idea Selection": "アイデア選定",
+"Decision By": "決定者",
+"Decision Date": "決定日",
+"Decision Comments": "決定コメント",
+"Review Result": "レビュー結果",
+"Innovation Project": "イノベーションプロジェクト",
+
+"Additional Data": "追加データ",
+"Step": "ステップ",
+"Created By": "作成者",
+"Creation Date": "作成日",
+"Voting Conducted": "投票実施",
+"Likes Ratio": "いいね率",
+"Neutrals": "中立",
+"Dislikes": "低評価",
+"Voting Iterations": "投票回数",
+"Completion Date": "完了日",
+"Duration Review": "レビュー期間",
+"Duration Implementation": "実装期間",
+
+"Return & Request Details": "差し戻し・詳細依頼",
+"Create": "作成",
+"Initial Review": "初期レビュー",
+"Submit For Analysis": "分析に提出",
+"Refinement & Analysis": "詳細化・分析",
+"Continue": "継続",
+"Shelve": "保留",
+"Shelved": "保留済み",
+"Approve & Select": "承認・選定",
+"Selected": "選定済み",
+"Rejected": "却下済み",
+"Initiate Voting": "投票を開始",
+"End Voting": "投票を終了",
+
+"Votes": "投票",
+"Related Items": "関連アイテム",
+
+
+
+"Supplier Package": "サプライヤーパッケージ (Supplier Package)",
+"Deliverables": "提出物 (Deliverables)",
+"Automatic Notifications": "自動通知",
+
+"Supplier": "サプライヤー",
+"Template": "テンプレート",
+"Shared Items": "共有アイテム",
+"Submittal Date": "提出日",
+"Instructions": "指示",
+
+"Contacts": "連絡先",
+"Requestor": "依頼者",
+"Contact Person": "連絡先担当者",
+"E-Mail": "メールアドレス",
+"Address": "住所",
+"City": "市区町村",
+"Time Zone": "タイムゾーン",
+
+"Status & KPIs": "ステータス・KPI",
+"Pending Proposals": "保留中の提案",
+"Days to next Target": "次の目標日までの日数",
+"Completion Date": "完了日",
+"Processing Time": "処理時間",
+"KPI Auto Display": "KPI 自動表示",
+"Submitted": "提出済み",
+
+"FTP Details": "FTP 詳細",
+"FTP Link": "FTP リンク",
+"FTP Username": "FTP ユーザー名",
+"FTP Password": "FTP パスワード",
+
+"Target": "目標",
+"Actual": "実績",
+"Deviation (days)": "差異 (日)",
+"Confirmation": "確認",
+"Shipment": "出荷",
+"Arrival": "到着",
+"No Target": "目標なし",
+
+"Item Counters": "アイテム数 (Item Counters)",
+"New": "新規",
+"Modified": "変更済み",
+"Repeated": "繰り返し",
+"Total": "合計",
+"Ratio": "比率",
+
+"Deliverable #1": "提出物 #1",
+"Deliverable #2": "提出物 #2",
+"Deliverable #3": "提出物 #3",
+"Deliverable #4": "提出物 #4",
+"Deliverable #5": "提出物 #5",
+"Reference Link": "参照リンク",
+"Process": "プロセス",
+"Confirm Receipt": "受領確認",
+"Provide Quote": "見積を提出",
+
+"Deliverables Summary": "提出物サマリー (Deliverables Summary)",
+"Deliverables Progress": "提出物進捗",
+"Next Deliverable": "次の提出物",
+"Next Deliverable Target Date": "次の提出物の目標日",
+"Pending Deliverables": "未完了の提出物",
+
+"On Hold Status Details": "保留ステータス詳細",
+"On Hold Set By": "保留設定者",
+"On Hold Date": "保留日",
+"On Hold Duration": "保留期間",
+"On Hold Comments": "保留コメント",
+
+"File Version": "ファイルバージョン",
+"Viewer": "ビューア",
+"Target Deliverable": "対象提出物",
+"Qty Requested": "要求数量",
+"Sort": "並び順",
+"Supplier ERP #": "サプライヤー ERP #",
+"Shipment Date": "出荷日",
+"Tracking #": "追跡番号",
+"Tracking Link": "追跡リンク",
+"IGI Done": "IGI 完了",
+"Previous Package": "前回パッケージ",
+
+"Submit to Supplier": "サプライヤーに提出",
+"End Process": "プロセス終了",
+"Confirm Shipment": "出荷確認",
+"Confirm Delivery & End Process": "納品確認・プロセス終了",
+"Returned": "差し戻し済み",
+"Return to requestor": "依頼者に差し戻し",
+"Resubmit package": "パッケージを再提出",
+"Confirmed": "確認済み",
+"Send Update": "更新を送信",
+"Set on Hold": "保留に設定",
+"On Hold": "保留中",
+"Continue Processing": "処理を再開",
+"Processing": "処理中",
+"Processing started": "処理開始",
+"Shipped": "出荷済み",
+
+
+"Planned": "計画済み",
+"Assign Task": "タスクを割り当て",
+"Assigned": "割り当て済み",
+"Send to assignee": "担当者に送信",
+"Return": "差し戻し",
+"In Work": "作業中",
+"Complete Task": "タスクを完了",
+"Completed": "完了済み",
+"Submit for review": "レビューに提出",
+"Review": "レビュー",
+"Request rework": "再作業を依頼",
+"Approve & Finish Task": "承認してタスクを完了",
+"Cancel": "キャンセル",
+"Cancelled": "キャンセル済み",
+"Set on hold": "保留に設定",
+
+"Follow-Up & Status Updates": "フォローアップ・ステータス更新",
+"Follow-Up Date": "フォローアップ日",
+"New Status Update": "新規ステータス更新",
+"Status Update Log": "ステータス更新ログ",
+
+"Schedule & Effort": "スケジュール・工数",
+"Schedule Variance": "スケジュール差異",
+"Start Date": "開始日",
+
+"Workflow Comments History": "ワークフローコメント履歴",
+"Comments Log": "コメントログ",
+
+"Cancellation Details": "キャンセル詳細",
+"Cancelled In Status": "キャンセル時ステータス",
+"Cancelled By": "キャンセル者",
+"Cancellation Date": "キャンセル日",
+"Cancellation Comments": "キャンセルコメント",
+
+"When entering status Assigned, the selected Assignee will be notified by mail and find this task in his My Outstanding Work list.": "割り当て済みステータスに入ると、選択された担当者にメール通知が送信され、このタスクが担当者の未処理作業リストに表示されます。",
+"Status Planned will be skipped automatically for tasks which do not depend on other tasks. However, if such a dependency is defined, the task will remain in this status. Once the related tasks completes, the dependent task will transition to Assigned automatically.": "他のタスクに依存しないタスクでは、計画済みステータスは自動的にスキップされます。ただし依存関係が定義されている場合、タスクはこのステータスに留まります。関連タスクが完了すると、依存タスクは自動的に割り当て済みへ移行します。",
+"Tasks can be cancelled by the owners at any time. All relevant stakeholders will be informed in this case automatically.": "タスクは所有者によっていつでもキャンセルできます。その場合、関係するステークホルダーには自動的に通知されます。",
+"Status Review is enforced if a Reviewer has been selected and will be skipped otherwise": "レビュー担当者が選択されている場合はレビューステータスが適用され、選択されていない場合はスキップされます。",
+
+
+"Project Approval": "プロジェクト承認 (Project Approval)",
+"Specification": "仕様書",
+"Concept": "コンセプト (Concept)",
+"Development": "開発",
+"Validation": "検証",
+"Production": "生産",
+
+"Submit for approval": "承認に提出",
+"Reject project": "プロジェクトを却下",
+"Approve Project": "プロジェクトを承認",
+"Start Project": "プロジェクト開始",
+
+"Start Concept Phase": "コンセプトフェーズを開始",
+"Start Development Phase": "開発フェーズを開始",
+"Start Validation Phase": "検証フェーズを開始",
+"Start Production Phase": "生産フェーズを開始",
+
+"Submit to Gate Review": "ゲートレビューに提出",
+"Return to Specification Phase": "仕様書フェーズに差し戻し",
+"Return to Concept Phase": "コンセプトフェーズに差し戻し",
+"Return to Development Phase": "開発フェーズに差し戻し",
+"Return to Validation Phase": "検証フェーズに差し戻し",
+"Return to Production Phase": "生産フェーズに差し戻し",
+
+"Cancel Project": "プロジェクトをキャンセル",
+"Close Project": "プロジェクトをクローズ",
+
+"If project budget is above threshold defined in project template, approval is required": "プロジェクト予算がプロジェクトテンプレートで定義されたしきい値を超える場合、承認が必要です。",
+"Once the project got approved, defined tasks will be initiated automatically for each of the phases": "プロジェクトが承認されると、各フェーズで定義されたタスクが自動的に開始されます。",
+"When project gets cancelled, the project, its phase records and in work tasks will all get archived": "プロジェクトがキャンセルされると、プロジェクト、フェーズレコード、および作業中のタスクはすべてアーカイブされます。",
+"Once all tasks of a Phase complete, the Gate Review will be initiated automatically. If needed, project owners may submit the projects to gate reviews without the need to wait for phase task completion": "フェーズ内のすべてのタスクが完了すると、ゲートレビューが自動的に開始されます。必要に応じて、プロジェクト所有者はフェーズタスクの完了を待たずにプロジェクトをゲートレビューに提出できます。",
+
+
+"Supplier Package Template": "サプライヤーパッケージテンプレート (Supplier Package Template)",
+"Package Files": "パッケージファイル",
+"Package Header": "パッケージヘッダー",
+"Package FTP Details": "パッケージ FTP 詳細",
+"Package Target Schedule": "パッケージ目標スケジュール",
+"Package Deliverables": "パッケージ提出物",
+
+"Offset Confirmation": "確認オフセット",
+"Offset Shipment": "出荷オフセット",
+"Offset Arrival": "到着オフセット",
+"Target Offset": "目標オフセット",
+
+"Line Items Ratio": "明細アイテム比率",
+"Pending Supplier Proposals": "保留中のサプライヤー提案",
+
+
+
+"FMEA Details": "FMEA 詳細",
+"FMEA Analysis results": "FMEA 解析結果",
+"FMEA Workflow Actions": "FMEA ワークフローアクション",
+"FMEA Milestones": "FMEA マイルストーン",
+
+"FMEA Requester Details": "FMEA 依頼者詳細",
+"Type of FMEA required": "必要な FMEA タイプ",
+"Process or Product name/number": "プロセスまたは製品名 / 番号",
+"Process or Product Image": "プロセスまたは製品画像",
+"Request Date": "依頼日",
+"Requested By": "依頼者",
+"Request Notes": "依頼ノート",
+
+"FMEA Actions": "FMEA アクション",
+"Carried out by": "実施者",
+
+"Start FMEA": "FMEA を開始",
+"[01] Define FMEA Scores": "[01] FMEA スコアを定義",
+"Update FMEA Scores": "FMEA スコアを更新",
+"Define complete pass to Measure": "定義完了後、測定へ進む",
+
+"[02] Measure FMEA Scores": "[02] FMEA スコアを測定",
+"Measure complete pass to Analyze": "測定完了後、分析へ進む",
+
+"[03] Analyze FMEA Scores": "[03] FMEA スコアを分析",
+"Analyze complete pass to Improve": "分析完了後、改善へ進む",
+
+"[04] Improve FMEA Scores": "[04] FMEA スコアを改善",
+"FMEA Completed": "FMEA 完了",
+
+"[05] Control FMEA Scores": "[05] FMEA スコアを制御",
+
+"You must complete the FMEA Analysis (Before Scores) to move forward": "次へ進むには、FMEA 解析 (スコア前) を完了する必要があります。",
+"You must complete the FMEA Analysis (After Scores) to move forward": "次へ進むには、FMEA 解析 (スコア後) を完了する必要があります。",
+
+
+"Key Process Step or Input": "主要プロセスステップ / 入力 (Key Process Step or Input)",
+"Potential Failure Mode": "潜在的故障モード (Potential Failure Mode)",
+"Potential Failure Effects": "潜在的故障影響 (Potential Failure Effects)",
+"SEV": "重大度 (SEV)",
+"Potential Causes": "潜在的原因 (Potential Causes)",
+"OCC": "発生度 (OCC)",
+"Current Controls": "現行管理策 (Current Controls)",
+"DET": "検出度 (DET)",
+"RPN": "リスク優先数 (RPN)",
+"FMEA Priority": "FMEA 優先度 (FMEA Priority)",
+"Actions Recommended": "推奨処置 (Actions Recommended)",
+"Responsible": "担当者",
+"Actions Taken": "実施済み処置 (Actions Taken)",
+"SEV After": "対策後重大度 (SEV After)",
+"OCC After": "対策後発生度 (OCC After)",
+"DET After": "対策後検出度 (DET After)",
+"RPN After": "対策後リスク優先数 (RPN After)",
+"FMEA Result": "FMEA 結果 (FMEA Result)",
+
+"Project KPIs": "プロジェクト KPI (Project KPIs)",
+"Budget Consumption": "予算消化率 (Budget Consumption)",
+"Status": "ステータス",
+"Current Phase": "現在のフェーズ",
+"Phase Progress": "フェーズ進捗",
+
+
+
+
+
+"Tracking": "追跡 (Tracking)",
+
+"Problem Statement": "問題記述 (Problem Statement)",
+"Objective": "目的",
+"Scope": "スコープ",
+"Note (Define)": "ノート (Define)",
+
+"Possible Causes": "想定原因 (Possible Causes)",
+"Root Cause": "根本原因 (Root Cause)",
+"Root Cause Code": "根本原因コード",
+"Note (Analyze)": "ノート (Analyze)",
+
+"Action Taken": "実施した処置 (Action Taken)",
+"Create Change Request": "変更要求 (Change Request) を作成",
+"Note (Improve)": "ノート (Improve)",
+
+"Control Summary": "制御サマリー (Control Summary)",
+"Note (Control)": "ノート (Control)",
+
+
+
+
+
+"Documents": "ドキュメント (Documents)",
+"Owning Group": "所有グループ",
+"Document Class Name": "ドキュメント分類名",
+
+"Expiration": "有効期限 (Expiration)",
+"Timeout Interval": "タイムアウト間隔",
+"Release Date": "リリース日",
+"Expiration Date": "有効期限日",
+"Days Remaining": "残日数",
+
+"Training Owner and Method": "トレーニング責任者・方法",
+"Trainer": "トレーナー",
+"Training Type": "トレーニングタイプ",
+
+"Classification Values": "分類値",
+
+
 
 
 };
@@ -1091,7 +1585,6 @@ const GLOSSARY_KO = {
   "Current State": "현재 상태",
   "Flag": "플래그",
   "Duration (days)": "기간(일)",
-  "Priority": "우선순위",
   "Number": "번호",
   "Title": "제목",
   "Description": "설명",
@@ -1349,7 +1842,7 @@ const GLOSSARY_KO = {
 "Depends On": "선행 작업",
 "Start After": "시작 후",
 "Finish Until": "완료 기한",
-"Priority": "우선순위",
+"Priority": "우선순위 (Priority)",
 "Team": "팀",
 "Users": "사용자",
 "Reviewer": "검토자",
@@ -2081,6 +2574,559 @@ const GLOSSARY_KO = {
 
 
 
+
+
+
+"Sub Requirements": "하위 요구사항 (Sub Requirements)",
+"Parent Requirements": "상위 요구사항 (Parent Requirements)",
+"Implemented By": "구현 주체",
+"All Validation Test Results": "전체 검증 테스트 결과",
+
+"Related Specification": "관련 사양",
+"Graphics": "이미지 및 도면",
+"KPIs & Latest Validation": "KPI 및 최신 검증",
+"Cost & Effort": "비용 및 공수",
+"Validation": "검증",
+
+"Keyword": "키워드",
+
+"Reference Alerts": "참조 알림 (Reference Alerts)",
+"Validation Status": "검증 상태",
+"Validation Date": "검증일",
+"Validation Process": "검증 프로세스",
+"Requirement KPIs": "요구사항 KPI",
+
+"Risk": "리스크",
+"Difficulty": "난이도",
+
+"Labor Cost": "인건비/노무비 (Labor Cost)",
+"Material Cost": "재료비",
+"Tooling Cost": "치공구 비용 (Tooling Cost)",
+"Assumptions": "전제 조건",
+
+"Dependencies": "의존 관계",
+
+"Test Procedure": "테스트 절차",
+"Expected Result": "예상 결과",
+"Success Criteria": "성공 기준",
+
+"Descriptor": "디스크립터",
+
+
+
+
+
+
+
+"Requirement Approval": "요구사항 승인 (Requirement Approval)",
+"Affected Requirements": "영향 대상 요구사항 (Affected Requirements)",
+"Approval Flow": "승인 플로우",
+"Approval": "승인",
+
+"Internal Approver": "내부 승인자",
+"Approval Date Internal Review": "내부 검토 승인일",
+"Change Reason": "변경 사유",
+"Approver": "승인자",
+"Target Date": "목표일",
+"Approval Date": "승인일",
+"Internal Review": "내부 검토",
+
+"Define": "정의 (Define)",
+"Submit for review": "검토 제출",
+"Request External Review": "외부 검토 요청",
+"External Review": "외부 검토",
+"External Approval": "외부 승인",
+"Return to Definition": "정의 단계로 반려",
+"Reject": "거부",
+"Released": "릴리스됨",
+"Approve": "승인",
+
+"Requirement Validation": "요구사항 검증 (Requirement Validation)",
+"Steps": "단계",
+"Related Processes": "관련 프로세스",
+"Summary": "요약",
+
+"Equipment Required": "필요 장비",
+"Special Instructions": "특별 지시사항 (Special Instructions)",
+"Final Result": "최종 결과",
+"Current State": "현재 상태",
+
+"Schedule & Responsibility": "일정 및 담당",
+"Assignee": "담당자",
+"Target Completion Date": "목표 완료일",
+"Actual Completion Date": "실제 완료일",
+"Preparation": "준비",
+"Execution": "실행",
+"Reporting": "보고",
+
+"Test Run Images": "테스트 실행 이미지",
+"Closing & Results": "종결 및 결과",
+"Result": "결과",
+"Repetition": "반복 횟수",
+"Repetition Required": "재실시 필요 여부",
+"Repetition Date": "재실시일",
+"Next Validation": "다음 검증",
+
+"Acknowledgement": "수령 확인 (Acknowledgement)",
+"Requested": "요청됨",
+"Submit for acknowledgement": "수령 확인 제출",
+"Acknowledge": "수령 확인",
+
+"Base Requirement": "기준 요구사항",
+"Related Requirements": "관련 요구사항",
+"Previous Result": "이전 결과",
+
+"Planning": "계획 중",
+"Assign": "할당",
+"Finish Preparation": "준비 완료",
+"Finish Execution": "실행 완료",
+"Complete": "완료",
+
+
+
+
+
+"Requirement Specification": "요구사항 사양 (Requirement Specification)",
+"Requirements Counter": "요구사항 수 (Requirements Counter)",
+"Top Level Requirement": "최상위 요구사항 (Top Level Requirement)",
+"Customer": "고객",
+
+"Draft / Update": "초안 / 업데이트",
+"Active": "활성",
+"Set Active": "활성으로 설정",
+"Disable to allow for updates": "업데이트를 허용하기 위해 비활성화",
+"Update Duration & Timeline": "기간 및 타임라인 업데이트",
+"Timeline will be updated automatically when setting a template to status Active": "템플릿을 활성 상태로 설정하면 타임라인이 자동으로 업데이트됩니다.",
+
+"Decisions": "결정 사항",
+"Group Name": "그룹 이름",
+"Business Unit": "사업부",
+"Internal Approvers": "내부 승인자",
+"External Approvers": "외부 승인자",
+
+"Reference Specification Data": "참조 사양 데이터 (Reference Specification Data)",
+"Filename": "파일명",
+"Version": "버전",
+"Date Received": "수신일",
+"Sent By": "발신자",
+
+"Decision": "결정",
+"Rationale": "판단 근거 (Rationale)",
+"Progress": "진척도",
+"Category": "카테고리",
+
+
+
+
+
+
+
+
+"Expected Improvement": "예상 개선 효과 (Expected Improvement)",
+"External Reference": "외부 참조",
+"Proposed Actions": "다음 조치안",
+"Known Risks": "알려진 리스크",
+"Feasibility": "실현 가능성 (Feasibility)",
+"Note": "노트",
+"Team": "팀",
+"Idea Status": "아이디어 상태",
+
+"Related Ideas": "관련 아이디어",
+"Similar": "유사",
+"Related": "관련",
+"Conflicting": "Conflicting",
+"Strategic Fit": "전략 적합성 (Strategic Fit)",
+"Market Attractiveness": "시장 매력도",
+"Innovation": "혁신성 (Innovation)",
+"Cost Savings": "비용 절감",
+"Score": "점수",
+
+"Total Score": "총점",
+"Score Flag": "점수 플래그",
+"Time To Market": "시장 출시까지의 기간 (Time To Market)",
+"Estimated Investment": "예상 투자액",
+"Analysis Remarks": "분석 비고 (Analysis Remarks)",
+"Idea Refinement": "아이디어 구체화 (Idea Refinement)",
+"Voting Users (addtl.)": "추가 투표자",
+
+"Voting": "투표",
+"Votes Graph": "투표 그래프",
+"Total Votes Flag": "점수 플래그",
+"Time To Market": "시장 출시까지의 기간 (Time To Market)",
+"Estimated Investment": "예상 투자액",
+"Likes": "좋아요",
+"Votes Left": "남은 투표수",
+"No voting yet": "아직 투표 없음",
+
+"Idea Selection": "아이디어 선정",
+"Decision By": "결정자",
+"Decision Date": "결정일",
+"Decision Comments": "결정 코멘트",
+"Review Result": "검토 결과",
+"Innovation Project": "혁신 프로젝트",
+
+"Additional Data": "추가 데이터",
+"Step": "단계",
+"Created By": "생성자",
+"Creation Date": "생성일",
+"Voting Conducted": "투표 실시",
+"Likes Ratio": "좋아요 비율",
+"Neutrals": "중립",
+"Dislikes": "싫어요",
+"Voting Iterations": "투표 횟수",
+"Completion Date": "완료일",
+"Duration Review": "검토 기간",
+"Duration Implementation": "구현 기간",
+
+"Return & Request Details": "반려 및 세부 정보 요청",
+"Create": "생성",
+"Initial Review": "초기 검토",
+"Submit For Analysis": "분석 제출",
+"Refinement & Analysis": "구체화 및 분석",
+"Continue": "계속",
+"Shelve": "보류",
+"Shelved": "보류됨",
+"Approve & Select": "승인 및 선정",
+"Selected": "선정됨",
+"Rejected": "거부됨",
+"Initiate Voting": "투표 시작",
+"End Voting": "투표 종료",
+
+"Votes": "투표",
+"Related Items": "관련 아이템",
+
+
+
+
+
+
+
+
+
+
+"Supplier Package": "공급업체 패키지 (Supplier Package)",
+"Deliverables": "제출물 (Deliverables)",
+"Automatic Notifications": "자동 알림",
+
+"Supplier": "공급업체",
+"Template": "템플릿",
+"Shared Items": "공유 아이템",
+"Submittal Date": "제출일",
+"Instructions": "지시사항",
+
+"Contacts": "연락처",
+"Requestor": "요청자",
+"Contact Person": "담당 연락처",
+"E-Mail": "이메일 주소",
+"Address": "주소",
+"City": "도시",
+"Time Zone": "시간대",
+
+"Status & KPIs": "상태 및 KPI",
+"Pending Proposals": "보류 중 제안",
+"Days to next Target": "다음 목표일까지 남은 일수",
+"Completion Date": "완료일",
+"Processing Time": "처리 시간",
+"KPI Auto Display": "KPI 자동 표시",
+"Submitted": "제출됨",
+
+"FTP Details": "FTP 세부 정보",
+"FTP Link": "FTP 링크",
+"FTP Username": " 세부 정보",
+"FTP Link": "FTP 링크",
+"FTP Username": "FTP 사용자 이름",
+"FTP Password": "FTP 비밀번호",
+
+"Target": "목표",
+"Actual": "실적",
+"Deviation (days)": "편차 (일)",
+"Confirmation": "확인",
+"Shipment": "출하",
+"Arrival": "도착",
+"No Target": "목표 없음",
+
+"Item Counters": "아이템 수 (Item Counters)",
+"New": "신규",
+"Modified": "수정됨",
+"Repeated": "반복",
+"Total": "합계",
+"Ratio": "비율",
+
+"Deliverable #1": "제출물 #1",
+"Deliverable #2": "제출물 #2",
+"Deliverable #3": "제출물 #3",
+"Deliverable #4": "제출물 #4",
+"Deliverable #5": "제출물 #5",
+"Reference Link": "참조 링크",
+"Process": "프로세스",
+"Confirm Receipt": "수령 확인",
+"Provide Quote": "견적 제출",
+
+"Deliverables Summary": "제출물 요약 (Deliverables Summary)",
+"Deliverables Progress": "제출물 진행률",
+"Next Deliverable": "다음 제출물",
+"Next Deliverable Target Date": "다음 제출물 목표일",
+"Pending Deliverables": "미완료 제출물",
+
+"On Hold Status Details": "보류 상태 세부 정보",
+"On Hold Set By": "보류 설정자",
+"On Hold Date": "보류일",
+"On Hold Duration": "보류 기간",
+"On Hold Comments": "보류 코멘트",
+
+"File Version": "파일 버전",
+"Viewer": "뷰어",
+"Target Deliverable": "대상 제출물",
+"Qty Requested": "요청 수량",
+"Sort": "정렬 순서",
+"Supplier ERP #": "공급업체 ERP #",
+"Shipment Date": "출하일",
+"Tracking #": "추적 번호",
+"Tracking Link": "추적 링크",
+"IGI Done": "IGI 완료",
+"Previous Package": "이전 패키지",
+
+"Submit to Supplier": "공급업체에 제출",
+"End Process": "프로세스 종료",
+"Confirm Shipment": "출하 확인",
+"Confirm Delivery & End Process": "납품 확인 및 프로세스 종료",
+"Returned": "반려됨",
+"Return to requestor": "요청자에게 반려",
+"Resubmit package": "패키지 재제출",
+"Confirmed": "확인됨",
+"Send Update": "업데이트 전송",
+"Set on Hold": "보류로 설정",
+"On Hold": "보류 중",
+"Continue Processing": "처리 재개",
+"Processing": "처리 중",
+"Processing started": "처리 시작",
+"Shipped": "출하됨",
+
+
+
+
+
+
+"Planned": "계획됨",
+"Assign Task": "작업 할당",
+"Assigned": "할당됨",
+"Send to assignee": "담당자에게 전송",
+"Return": "반려",
+"In Work": "작업 중",
+"Complete Task": "작업 완료",
+"Completed": "완료됨",
+"Submit for review": "검토 제출",
+"Review": "검토",
+"Request rework": "재작업 요청",
+"Approve & Finish Task": "승인 및 작업 완료",
+"Cancel": "취소",
+"Cancelled": "취소됨",
+"Set on hold": "보류로 설정",
+
+"Follow-Up & Status Updates": "후속 조치 및 상태 업데이트",
+"Follow-Up Date": "후속 조치일",
+"New Status Update": "신규 상태 업데이트",
+"Status Update Log": "상태 업데이트 로그",
+
+"Schedule & Effort": "일정 및 공수",
+"Schedule Variance": "일정 편차",
+"Start Date": "시작일",
+
+"Workflow Comments History": "워크플로우 코멘트 이력",
+"Comments Log": "코멘트 로그",
+
+"Cancellation Details": "취소 상세",
+"Cancelled In Status": "취소 당시 상태",
+"Cancelled By": "취소자",
+"Cancellation Date": "취소일",
+"Cancellation Comments": "취소 코멘트",
+
+"When entering status Assigned, the selected Assignee will be notified by mail and find this task in his My Outstanding Work list.": "할당됨 상태로 전환되면 선택된 담당자에게 이메일 알림이 전송되고, 해당 작업이 담당자의 미처리 작업 목록에 표시됩니다.",
+"Status Planned will be skipped automatically for tasks which do not depend on other tasks. However, if such a dependency is defined, the task will remain in this status. Once the related tasks completes, the dependent task will transition to Assigned automatically.": "다른 작업에 의존하지 않는 작업은 계획됨 상태가 자동으로 건너뛰어집니다. 단, 의존 관계가 정의된 경우 작업은 이 상태에 머무릅니다. 관련 작업이 완료되면 의존 작업은 자동으로 할당됨 상태로 전환됩니다.",
+"Tasks can be cancelled by the owners at any time. All relevant stakeholders will be informed in this case automatically.": "작업은 소유자가 언제든지 취소할 수 있습니다. 이 경우 관련 이해관계자에게 자동으로 알림이 전송됩니다.",
+"Status Review is enforced if a Reviewer has been selected and will be skipped otherwise": "검토자가 선택된 경우 검토 상태가 적용되며, 그렇지 않은 경우 건너뛰어집니다.",
+
+
+
+
+
+
+
+"Project Approval": "프로젝트 승인 (Project Approval)",
+"Specification": "사양서",
+"Concept": "컨셉 (Concept)",
+"Development": "개발",
+"Validation": "검증",
+"Production": "생산",
+
+"Submit for approval": "승인 제출",
+"Reject project": "프로젝트 거부",
+"Approve Project": "프로젝트 승인",
+"Start Project": "프로젝트 시작",
+
+"Start Concept Phase": "컨셉 단계 시작",
+"Start Development Phase": "개발 단계 시작",
+"Start Validation Phase": "검증 단계 시작",
+"Start Production Phase": "생산 단계 시작",
+
+"Submit to Gate Review": "게이트 리뷰에 제출",
+"Return to Specification Phase": "사양서 단계로 반려",
+"Return to Concept Phase": "컨셉 단계로 반려",
+"Return to Development Phase": "개발 단계로 반려",
+"Return to Validation Phase": "검증 단계로 반려",
+"Return to Production Phase": "생산 단계로 반려",
+
+"Cancel Project": "프로젝트 취소",
+"Close Project": "프로젝트 종료",
+
+"If project budget is above threshold defined in project template, approval is required": "프로젝트 예산이 프로젝트 템플릿에 정의된 임계값을 초과하는 경우 승인이 필요합니다.",
+"Once the project got approved, defined tasks will be initiated automatically for each of the phases": "프로젝트가 승인되면 각 단계에 정의된 작업이 자동으로 시작됩니다.",
+"When project gets cancelled, the project, its phase records and in work tasks will all get archived": "프로젝트가 취소되면 프로젝트, 해당 단계 레코드 및 작업 중인 작업이 모두 보관 처리됩니다.",
+"Once all tasks of a Phase complete, the Gate Review will be initiated automatically. If needed, project owners may submit the projects to gate reviews without the need to wait for phase task completion": "단계의 모든 작업이 완료되면 게이트 리뷰가 자동으로 시작됩니다. 필요한 경우 프로젝트 소유자는 단계 작업 완료를 기다리지 않고 프로젝트를 게이트 리뷰에 제출할 수 있습니다.",
+
+
+
+
+
+
+"Supplier Package Template": "공급업체 패키지 템플릿 (Supplier Package Template)",
+"Package Files": "패키지 파일",
+"Package Header": "패키지 헤더",
+"Package FTP Details": "패키지 FTP 세부 정보",
+"Package Target Schedule": "패키지 목표 일정",
+"Package Deliverables": "패키지 제출물",
+
+"Offset Confirmation": "확인 오프셋",
+"Offset Shipment": "출하 오프셋",
+"Offset Arrival": "도착 오프셋",
+"Target Offset": "목표 오프셋",
+
+"Line Items Ratio": "명세 아이템 비율",
+"Pending Supplier Proposals": "보류 중인 공급업체 제안",
+
+
+
+
+
+
+
+
+"FMEA Details": "FMEA 상세",
+"FMEA Analysis results": "FMEA 분석 결과",
+"FMEA Workflow Actions": "FMEA 워크플로우 작업",
+"FMEA Milestones": "FMEA 마일스톤",
+
+"FMEA Requester Details": "FMEA 요청자 상세",
+"Type of FMEA required": "필요한 FMEA 유형",
+"Process or Product name/number": "프로세스 또는 제품명 / 번호",
+"Process or Product Image": "프로세스 또는 제품 이미지",
+"Request Date": "요청일",
+"Requested By": "요청자",
+"Request Notes": "요청 노트",
+
+"FMEA Actions": "FMEA 작업",
+"Carried out by": "실시자",
+
+"Start FMEA": "FMEA 시작",
+"[01] Define FMEA Scores": "[01] FMEA 점수 정의",
+"Update FMEA Scores": "FMEA 점수 업데이트",
+"Define complete pass to Measure": "정의 완료 후 측정으로 진행",
+
+"[02] Measure FMEA Scores": "[02] FMEA 점수 측정",
+"Measure complete pass to Analyze": "측정 완료 후 분석으로 진행",
+
+"[03] Analyze FMEA Scores": "[03] FMEA 점수 분석",
+"Analyze complete pass to Improve": "분석 완료 후 개선으로 진행",
+
+"[04] Improve FMEA Scores": "[04] FMEA 점수 개선",
+"FMEA Completed": "FMEA 완료",
+
+"[05] Control FMEA Scores": "[05] FMEA 점수 제어",
+
+"You must complete the FMEA Analysis (Before Scores) to move forward": "다음 단계로 진행하려면 FMEA 분석 (점수 입력 전)을 완료해야 합니다.",
+"You must complete the FMEA Analysis (After Scores) to move forward": "다음 단계로 진행하려면 FMEA 분석 (점수 입력 후)을 완료해야 합니다.",
+
+
+
+
+
+
+"Key Process Step or Input": "주요 프로세스 단계 / 입력 (Key Process Step or Input)",
+"Potential Failure Mode": "잠재 고장 모드 (Potential Failure Mode)",
+"Potential Failure Effects": "잠재 고장 영향 (Potential Failure Effects)",
+"SEV": "심각도 (SEV)",
+"Potential Causes": "잠재 원인 (Potential Causes)",
+"OCC": "발생도 (OCC)",
+"Current Controls": "현재 관리 방안 (Current Controls)",
+"DET": "검출도 (DET)",
+"RPN": "위험 우선순위 수 (RPN)",
+"FMEA Priority": "FMEA 우선순위 (FMEA Priority)",
+"Actions Recommended": "권장 조치 (Actions Recommended)",
+"Responsible": "담당자",
+"Actions Taken": "실시된 조치 (Actions Taken)",
+"SEV After": "조치 후 심각도 (SEV After)",
+"OCC After": "조치 후 발생도 (OCC After)",
+"DET After": "조치 후 검출도 (DET After)",
+"RPN After": "조치 후 위험 우선순위 수 (RPN After)",
+"FMEA Result": "FMEA 결과 (FMEA Result)",
+
+
+
+
+
+
+
+"Project KPIs": "프로젝트 KPI (Project KPIs)",
+"Budget Consumption": "예산 사용률 (Budget Consumption)",
+"Status": "상태",
+"Current Phase": "현재 단계",
+"Phase Progress": "단계 진행률",
+
+
+
+
+"Tracking": "추적 (Tracking)",
+
+"Problem Statement": "문제 기술 (Problem Statement)",
+"Objective": "목적",
+"Scope": "범위",
+"Note (Define)": "노트 (Define)",
+
+"Possible Causes": "예상 원인 (Possible Causes)",
+"Root Cause": "근본 원인 (Root Cause)",
+"Root Cause Code": "근본 원인 코드",
+"Note (Analyze)": "노트 (Analyze)",
+
+"Action Taken": "실시한 조치 (Action Taken)",
+"Create Change Request": "변경 요청 생성",
+"Note (Improve)": "노트 (Improve)",
+
+"Control Summary": "제어 요약 (Control Summary)",
+"Note (Control)": "노트 (Control)",
+
+
+
+
+"Documents": "문서 (Documents)",
+"Owning Group": "소유 그룹",
+"Document Class Name": "문서 분류명",
+
+"Expiration": "만료 (Expiration)",
+"Timeout Interval": "타임아웃 간격",
+"Release Date": "릴리스일",
+"Expiration Date": "만료일",
+"Days Remaining": "남은 일수",
+
+"Training Owner and Method": "교육 책임자 및 방법",
+"Trainer": "강사",
+"Training Type": "교육 유형",
+
+"Classification Values": "분류 값",
+
+
+
+
+
 };
 
 const GLOSSARY_DE = {
@@ -2133,7 +3179,7 @@ const GLOSSARY_DE = {
   "Current State": "Aktueller Status",
   "Flag": "Kennzeichen",
   "Duration (days)": "Dauer (Tage)",
-  "Priority": "Priorität",
+"Priority": "Priorität (Priority)",
   "Number": "Nummer",
   "Title": "Titel",
   "Description": "Beschreibung",
@@ -2964,6 +4010,561 @@ const GLOSSARY_DE = {
 "CAPA Complete": "CAPA abgeschlossen",
 
 
+
+
+
+
+
+
+"Sub Requirements": "Untergeordnete Anforderungen (Sub Requirements)",
+"Parent Requirements": "Übergeordnete Anforderungen (Parent Requirements)",
+"Implemented By": "Implementiert durch",
+"All Validation Test Results": "Alle Validierungstestergebnisse",
+
+"Related Specification": "Zugehörige Spezifikation",
+"Graphics": "Grafiken",
+"KPIs & Latest Validation": "KPIs und letzte Validierung",
+"Cost & Effort": "Kosten und Aufwand",
+"Validation": "Validierung",
+
+"Keyword": "Schlüsselwort",
+
+"Reference Alerts": "Referenzwarnungen (Reference Alerts)",
+"Validation Status": "Validierungsstatus",
+"Validation Date": "Validierungsdatum",
+"Validation Process": "Validierungsprozess",
+"Requirement KPIs": "Anforderungs-KPIs",
+
+"Risk": "Risiko",
+"Difficulty": "Schwierigkeit",
+
+"Labor Cost": "Personal- und Arbeitskosten (Labor Cost)",
+"Material Cost": "Materialkosten",
+"Tooling Cost": "Werkzeugkosten (Tooling Cost)",
+"Assumptions": "Annahmen",
+
+"Dependencies": "Abhängigkeiten",
+
+"Test Procedure": "Testverfahren",
+"Expected Result": "Erwartetes Ergebnis",
+"Success Criteria": "Erfolgskriterien",
+
+"Descriptor": "Deskriptor",
+
+
+
+
+
+
+
+"Requirement Approval": "Anforderungsgenehmigung (Requirement Approval)",
+"Affected Requirements": "Betroffene Anforderungen (Affected Requirements)",
+"Approval Flow": "Genehmigungsablauf",
+"Approval": "Genehmigung",
+
+"Internal Approver": "Interner Genehmiger",
+"Approval Date Internal Review": "Genehmigungsdatum der internen Prüfung",
+"Change Reason": "Änderungsgrund",
+"Approver": "Genehmiger",
+"Target Date": "Zieldatum",
+"Approval Date": "Genehmigungsdatum",
+"Internal Review": "Interne Prüfung",
+
+"Define": "Definition (Define)",
+"Submit for review": "Zur Prüfung einreichen",
+"Request External Review": "Externe Prüfung anfordern",
+"External Review": "Externe Prüfung",
+"External Approval": "Externe Genehmigung",
+"Return to Definition": "Zur Definition zurückgeben",
+"Reject": "Ablehnen",
+"Released": "Freigegeben",
+"Approve": "Genehmigen",
+
+"Requirement Validation": "Anforderungsvalidierung (Requirement Validation)",
+"Steps": "Schritte",
+"Related Processes": "Zugehörige Prozesse",
+"Summary": "Zusammenfassung",
+
+"Equipment Required": "Erforderliche Ausrüstung",
+"Special Instructions": "Besondere Anweisungen (Special Instructions)",
+"Final Result": "Endergebnis",
+"Current State": "Aktueller Status",
+
+"Schedule & Responsibility": "Zeitplan und Zuständigkeit",
+"Assignee": "Zugewiesene Person",
+"Target Completion Date": "Ziel-Fertigstellungstermin",
+"Actual Completion Date": "Tatsächlicher Fertigstellungstermin",
+"Preparation": "Vorbereitung",
+"Execution": "Ausführung",
+"Reporting": "Berichterstattung",
+
+"Test Run Images": "Testlaufbilder",
+"Closing & Results": "Abschluss und Ergebnisse",
+"Result": "Ergebnis",
+"Repetition": "Wiederholung",
+"Repetition Required": "Wiederholung erforderlich",
+"Repetition Date": "Wiederholungsdatum",
+"Next Validation": "Nächste Validierung",
+
+"Acknowledgement": "Empfangsbestätigung (Acknowledgement)",
+"Requested": "Angefordert",
+"Submit for acknowledgement": "Zur Empfangsbestätigung einreichen",
+"Acknowledge": "Empfang bestätigen",
+
+"Base Requirement": "Basisanforderung",
+"Related Requirements": "Zugehörige Anforderungen",
+"Previous Result": "Vorheriges Ergebnis",
+
+"Planning": "In Planung",
+"Assign": "Zuweisen",
+"Finish Preparation": "Vorbereitung abschließen",
+"Finish Execution": "Ausführung abschließen",
+"Complete": "Abgeschlossen",
+
+
+
+
+
+
+
+
+
+"Requirement Specification": "Anforderungsspezifikation (Requirement Specification)",
+"Requirements Counter": "Anzahl der Anforderungen (Requirements Counter)",
+"Top Level Requirement": "Oberste Anforderung (Top Level Requirement)",
+"Customer": "Kunde",
+
+"Draft / Update": "Entwurf / Aktualisierung",
+"Active": "Aktiv",
+"Set Active": "Auf aktiv setzen",
+"Disable to allow for updates": "Deaktivieren, um Aktualisierungen zu ermöglichen",
+"Update Duration & Timeline": "Dauer und Zeitplan aktualisieren",
+"Timeline will be updated automatically when setting a template to status Active": "Der Zeitplan wird automatisch aktualisiert, wenn eine Vorlage auf den Status Aktiv gesetzt wird.",
+
+"Decisions": "Entscheidungen",
+"Group Name": "Gruppenname",
+"Business Unit": "Geschäftsbereich",
+"Internal Approvers": "Interne Genehmiger",
+"External Approvers": "Externe Genehmiger",
+
+"Reference Specification Data": "Referenzspezifikationsdaten (Reference Specification Data)",
+"Filename": "Dateiname",
+"Version": "Version",
+"Date Received": "Eingangsdatum",
+"Sent By": "Gesendet von",
+
+"Decision": "Entscheidung",
+"Rationale": "Begründung (Rationale)",
+"Progress": "Fortschritt",
+"Category": "Kategorie",
+
+
+
+
+
+
+
+"Expected Improvement": "Erwartete Verbesserung (Expected Improvement)",
+"External Reference": "Externe Referenz",
+"Proposed Actions": "Vorgeschlagene nächste Maßnahmen",
+"Known Risks": "Bekannte Risiken",
+"Feasibility": "Machbarkeit (Feasibility)",
+"Note": "Notiz",
+"Team": "Team",
+"Idea Status": "Ideenstatus",
+
+"Related Ideas": "Zugehörige Ideen",
+"Similar": "Ähnlich",
+"Related": "Zugehörig",
+"Conflicting": "Conflicting",
+"Strategic Fit": "Strategische Passung (Strategic Fit)",
+"Market Attractiveness": "Marktattraktivität",
+"Innovation": "Innovationsgrad (Innovation)",
+"Cost Savings": "Kosteneinsparungen",
+"Score": "Punktzahl",
+
+"Total Score": "Gesamtpunktzahl",
+"Score Flag": "Bewertungskennzeichen",
+"Time To Market": "Markteinführungszeit (Time To Market)",
+"Estimated Investment": "Geschätzte Investition",
+"Analysis Remarks": "Analysebemerkungen (Analysis Remarks)",
+"Idea Refinement": "Ideenverfeinerung (Idea Refinement)",
+"Voting Users (addtl.)": "Zusätzliche Abstimmende",
+
+"Voting": "Abstimmung",
+"Votes Graph": "Abstimmungsdiagramm",
+"Total Votes": "Gesamtstimmen",
+"Likes": "Likes",
+"Votes Left": "Verbleibende Stimmen",
+"No voting yet": "Noch keine Abstimmung",
+
+"Idea Selection": "Ideenauswahl",
+"Decision By": "Entscheidung durch",
+"Decision Date": "Entscheidungsdatum",
+"Decision Comments": "Entscheidungskommentare",
+"Review Result": "Prüfergebnis",
+"Innovation Project": "Innovationsprojekt",
+
+"Additional Data": "Zusätzliche Daten",
+"Step": "Schritt",
+"Created By": "Erstellt von",
+"Creation Date": "Erstellungsdatum",
+"Voting Conducted": "Abstimmung durchgeführt",
+"Likes Ratio": "Like-Verhältnis",
+"Neutrals": "Neutral",
+"Dislikes": "Dislikes",
+"Voting Iterations": "Abstimmungsrunden",
+"Completion Date": "Abschlussdatum",
+"Duration Review": "Dauer der Prüfung",
+"Duration Implementation": "Dauer der Implementierung",
+
+"Return & Request Details": "Zurückgeben und Details anfordern",
+"Create": "Erstellen",
+"Initial Review": "Erstprüfung",
+"Submit For Analysis": "Zur Analyse einreichen",
+"Refinement & Analysis": "Verfeinerung und Analyse",
+"Continue": "Fortfahren",
+"Shelve": "Zurückstellen",
+"Shelved": "Zurückgestellt",
+"Approve & Select": "Genehmigen und auswählen",
+"Selected": "Ausgewählt",
+"Rejected": "Abgelehnt",
+"Initiate Voting": "Abstimmung starten",
+"End Voting": "Abstimmung beenden",
+
+"Votes": "Stimmen",
+"Related Items": "Zugehörige Elemente",
+
+
+
+
+
+
+
+
+"Supplier Package": "Lieferantenpaket (Supplier Package)",
+"Deliverables": "Liefergegenstände (Deliverables)",
+"Automatic Notifications": "Automatische Benachrichtigungen",
+
+"Supplier": "Lieferant",
+"Template": "Vorlage",
+"Shared Items": "Freigegebene Elemente",
+"Submittal Date": "Einreichungsdatum",
+"Instructions": "Anweisungen",
+
+"Contacts": "Kontakte",
+"Requestor": "Anforderer",
+"Contact Person": "Kontaktperson",
+"E-Mail": "E-Mail-Adresse",
+"Address": "Adresse",
+"City": "Stadt",
+"Time Zone": "Zeitzone",
+
+"Status & KPIs": "Status und KPIs",
+"Pending Proposals": "Ausstehende Angebote",
+"Days to next Target": "Tage bis zum nächsten Ziel",
+"Completion Date": "Abschlussdatum",
+"Processing Time": "Bearbeitungszeit",
+"KPI Auto Display": "Automatische KPI-Anzeige",
+"Submitted": "Eingereicht",
+
+"FTP Details": "FTP-Details",
+"FTP Link": "FTP-Link",
+"FTP Username": "FTP-Benutzername",
+"FTP Password": "FTP-Passwort",
+
+"Target": "Ziel",
+"Actual": "Ist",
+"Deviation (days)": "Abweichung (Tage)",
+"Confirmation": "Bestätigung",
+"Shipment": "Versand",
+"Arrival": "Ankunft",
+"No Target": "Kein Ziel",
+
+"Item Counters": "Elementzähler (Item Counters)",
+"New": "Neu",
+"Modified": "Geändert",
+"Repeated": "Wiederholt",
+"Total": "Gesamt",
+"Ratio": "Verhältnis",
+
+"Deliverable #1": "Liefergegenstand #1",
+"Deliverable #2": "Liefergegenstand #2",
+"Deliverable #3": "Liefergegenstand #3",
+"Deliverable #4": "Liefergegenstand #4",
+"Deliverable #5": "Liefergegenstand #5",
+"Reference Link": "Referenzlink",
+"Process": "Prozess",
+"Confirm Receipt": "Empfang bestätigen",
+"Provide Quote": "Angebot einreichen",
+
+"Deliverables Summary": "Zusammenfassung der Liefergegenstände (Deliverables Summary)",
+"Deliverables Progress": "Fortschritt der Liefergegenstände",
+"Next Deliverable": "Nächster Liefergegenstand",
+"Next Deliverable Target Date": "Zieldatum des nächsten Liefergegenstands",
+"Pending Deliverables": "Ausstehende Liefergegenstände",
+
+"On Hold Status Details": "Details zum Haltestatus",
+"On Hold Set By": "Auf Halten gesetzt von",
+"On Hold Date": "Haltedatum",
+"On Hold Duration": "Haltedauer",
+"On Hold Comments": "Haltekommentare",
+
+"File Version": "Dateiversion",
+"Viewer": "Viewer",
+"Target Deliverable": "Ziel-Liefergegenstand",
+"Qty Requested": "Angeforderte Menge",
+"Sort": "Sortierung",
+"Supplier ERP #": "Lieferanten-ERP #",
+"Shipment Date": "Versanddatum",
+"Tracking #": "Sendungsverfolgungsnummer",
+"Tracking Link": "Sendungsverfolgungslink",
+"IGI Done": "IGI abgeschlossen",
+"Previous Package": "Vorheriges Paket",
+
+"Submit to Supplier": "An Lieferanten einreichen",
+"End Process": "Prozess beenden",
+"Confirm Shipment": "Versand bestätigen",
+"Confirm Delivery & End Process": "Lieferung bestätigen und Prozess beenden",
+"Returned": "Zurückgegeben",
+"Return to requestor": "An Anforderer zurückgeben",
+"Resubmit package": "Paket erneut einreichen",
+"Confirmed": "Bestätigt",
+"Send Update": "Aktualisierung senden",
+"Set on Hold": "Auf Halten setzen",
+"On Hold": "Angehalten",
+"Continue Processing": "Bearbeitung fortsetzen",
+"Processing": "In Bearbeitung",
+"Processing started": "Bearbeitung gestartet",
+"Shipped": "Versendet",
+
+
+
+
+
+
+
+
+"Planned": "Geplant",
+"Assign Task": "Aufgabe zuweisen",
+"Assigned": "Zugewiesen",
+"Send to assignee": "An zugewiesene Person senden",
+"Return": "Zurückgeben",
+"In Work": "In Bearbeitung",
+"Complete Task": "Aufgabe abschließen",
+"Completed": "Abgeschlossen",
+"Submit for review": "Zur Prüfung einreichen",
+"Review": "Prüfung",
+"Request rework": "Nacharbeit anfordern",
+"Approve & Finish Task": "Genehmigen und Aufgabe abschließen",
+"Cancel": "Abbrechen",
+"Cancelled": "Abgebrochen",
+"Set on hold": "Auf Halten setzen",
+
+"Follow-Up & Status Updates": "Nachverfolgung und Statusaktualisierungen",
+"Follow-Up Date": "Nachverfolgungsdatum",
+"New Status Update": "Neue Statusaktualisierung",
+"Status Update Log": "Statusaktualisierungsprotokoll",
+
+"Schedule & Effort": "Zeitplan und Aufwand",
+"Schedule Variance": "Zeitplanabweichung",
+"Start Date": "Startdatum",
+
+"Workflow Comments History": "Workflow-Kommentarhistorie",
+"Comments Log": "Kommentarprotokoll",
+
+"Cancellation Details": "Stornierungsdetails",
+"Cancelled In Status": "Status bei Stornierung",
+"Cancelled By": "Storniert von",
+"Cancellation Date": "Stornierungsdatum",
+"Cancellation Comments": "Stornierungskommentare",
+
+"When entering status Assigned, the selected Assignee will be notified by mail and find this task in his My Outstanding Work list.": "Beim Wechsel in den Status Zugewiesen wird die ausgewählte zugewiesene Person per E-Mail benachrichtigt und findet diese Aufgabe in ihrer Liste offener Arbeiten.",
+"Status Planned will be skipped automatically for tasks which do not depend on other tasks. However, if such a dependency is defined, the task will remain in this status. Once the related tasks completes, the dependent task will transition to Assigned automatically.": "Der Status Geplant wird für Aufgaben ohne Abhängigkeit zu anderen Aufgaben automatisch übersprungen. Wenn eine solche Abhängigkeit definiert ist, bleibt die Aufgabe in diesem Status. Sobald die zugehörigen Aufgaben abgeschlossen sind, wechselt die abhängige Aufgabe automatisch in den Status Zugewiesen.",
+"Tasks can be cancelled by the owners at any time. All relevant stakeholders will be informed in this case automatically.": "Aufgaben können von den Eigentümern jederzeit storniert werden. In diesem Fall werden alle relevanten Beteiligten automatisch informiert.",
+"Status Review is enforced if a Reviewer has been selected and will be skipped otherwise": "Der Status Prüfung wird erzwungen, wenn ein Prüfer ausgewählt wurde, andernfalls wird er übersprungen.",
+
+
+
+
+
+
+
+"Project Approval": "Projektgenehmigung (Project Approval)",
+"Specification": "Spezifikation",
+"Concept": "Konzept (Concept)",
+"Development": "Entwicklung",
+"Validation": "Validierung",
+"Production": "Produktion",
+
+"Submit for approval": "Zur Genehmigung einreichen",
+"Reject project": "Projekt ablehnen",
+"Approve Project": "Projekt genehmigen",
+"Start Project": "Projekt starten",
+
+"Start Concept Phase": "Konzeptphase starten",
+"Start Development Phase": "Entwicklungsphase starten",
+"Start Validation Phase": "Validierungsphase starten",
+"Start Production Phase": "Produktionsphase starten",
+
+"Submit to Gate Review": "Zur Gate-Prüfung einreichen",
+"Return to Specification Phase": "Zur Spezifikationsphase zurückgeben",
+"Return to Concept Phase": "Zur Konzeptphase zurückgeben",
+"Return to Development Phase": "Zur Entwicklungsphase zurückgeben",
+"Return to Validation Phase": "Zur Validierungsphase zurückgeben",
+"Return to Production Phase": "Zur Produktionsphase zurückgeben",
+
+"Cancel Project": "Projekt abbrechen",
+"Close Project": "Projekt schließen",
+
+"If project budget is above threshold defined in project template, approval is required": "Wenn das Projektbudget den im Projekttemplate definierten Schwellenwert überschreitet, ist eine Genehmigung erforderlich.",
+"Once the project got approved, defined tasks will be initiated automatically for each of the phases": "Sobald das Projekt genehmigt wurde, werden die definierten Aufgaben für jede Phase automatisch gestartet.",
+"When project gets cancelled, the project, its phase records and in work tasks will all get archived": "Wenn das Projekt abgebrochen wird, werden das Projekt, die Phasendatensätze und alle in Bearbeitung befindlichen Aufgaben archiviert.",
+"Once all tasks of a Phase complete, the Gate Review will be initiated automatically. If needed, project owners may submit the projects to gate reviews without the need to wait for phase task completion": "Sobald alle Aufgaben einer Phase abgeschlossen sind, wird die Gate-Prüfung automatisch gestartet. Bei Bedarf können Projektverantwortliche Projekte zur Gate-Prüfung einreichen, ohne auf den Abschluss der Phasenaufgaben warten zu müssen.",
+
+
+
+
+
+
+"Supplier Package Template": "Lieferantenpaketvorlage (Supplier Package Template)",
+"Package Files": "Paketdateien",
+"Package Header": "Paketkopf",
+"Package FTP Details": "Paket-FTP-Details",
+"Package Target Schedule": "Zielzeitplan des Pakets",
+"Package Deliverables": "Paket-Liefergegenstände",
+
+"Offset Confirmation": "Bestätigungsversatz",
+"Offset Shipment": "Versandversatz",
+"Offset Arrival": "Ankunftsversatz",
+"Target Offset": "Zielversatz",
+
+"Line Items Ratio": "Verhältnis der Positionszeilen",
+"Pending Supplier Proposals": "Ausstehende Lieferantenvorschläge",
+
+
+
+
+
+
+
+
+
+
+"FMEA Details": "FMEA-Details",
+"FMEA Analysis results": "FMEA-Analyseergebnisse",
+"FMEA Workflow Actions": "FMEA-Workflow-Aktionen",
+"FMEA Milestones": "FMEA-Meilensteine",
+
+"FMEA Requester Details": "FMEA-Anfordererdetails",
+"Type of FMEA required": "Erforderlicher FMEA-Typ",
+"Process or Product name/number": "Prozess- oder Produktname / Nummer",
+"Process or Product Image": "Prozess- oder Produktbild",
+"Request Date": "Anforderungsdatum",
+"Requested By": "Angefordert von",
+"Request Notes": "Anforderungsnotizen",
+
+"FMEA Actions": "FMEA-Aktionen",
+"Carried out by": "Durchgeführt von",
+
+"Start FMEA": "FMEA starten",
+"[01] Define FMEA Scores": "[01] FMEA-Bewertungen definieren",
+"Update FMEA Scores": "FMEA-Bewertungen aktualisieren",
+"Define complete pass to Measure": "Nach Abschluss der Definition zur Messung fortfahren",
+
+"[02] Measure FMEA Scores": "[02] FMEA-Bewertungen messen",
+"Measure complete pass to Analyze": "Nach Abschluss der Messung zur Analyse fortfahren",
+
+"[03] Analyze FMEA Scores": "[03] FMEA-Bewertungen analysieren",
+"Analyze complete pass to Improve": "Nach Abschluss der Analyse zur Verbesserung fortfahren",
+
+"[04] Improve FMEA Scores": "[04] FMEA-Bewertungen verbessern",
+"FMEA Completed": "FMEA abgeschlossen",
+
+"[05] Control FMEA Scores": "[05] FMEA-Bewertungen steuern",
+
+"You must complete the FMEA Analysis (Before Scores) to move forward": "Um fortzufahren, müssen Sie die FMEA-Analyse (vor den Bewertungen) abschließen.",
+"You must complete the FMEA Analysis (After Scores) to move forward": "Um fortzufahren, müssen Sie die FMEA-Analyse (nach den Bewertungen) abschließen.",
+
+
+
+
+
+
+
+
+"Key Process Step or Input": "Wichtiger Prozessschritt / Eingang (Key Process Step or Input)",
+"Potential Failure Mode": "Potenzieller Fehlermodus (Potential Failure Mode)",
+"Potential Failure Effects": "Potenzielle Fehlerauswirkungen (Potential Failure Effects)",
+"SEV": "Schweregrad (SEV)",
+"Potential Causes": "Potenzielle Ursachen (Potential Causes)",
+"OCC": "Auftreten (OCC)",
+"Current Controls": "Aktuelle Kontrollmaßnahmen (Current Controls)",
+"DET": "Entdeckungswahrscheinlichkeit (DET)",
+"RPN": "Risikoprioritätszahl (RPN)",
+"FMEA Priority": "FMEA-Priorität (FMEA Priority)",
+"Actions Recommended": "Empfohlene Maßnahmen (Actions Recommended)",
+"Responsible": "Verantwortlich",
+"Actions Taken": "Durchgeführte Maßnahmen (Actions Taken)",
+"SEV After": "Schweregrad nach Maßnahme (SEV After)",
+"OCC After": "Auftreten nach Maßnahme (OCC After)",
+"DET After": "Entdeckungswahrscheinlichkeit nach Maßnahme (DET After)",
+"RPN After": "Risikoprioritätszahl nach Maßnahme (RPN After)",
+"FMEA Result": "FMEA-Ergebnis (FMEA Result)",
+
+
+
+
+
+
+
+"Project KPIs": "Projekt-KPIs (Project KPIs)",
+"Budget Consumption": "Budgetverbrauch (Budget Consumption)",
+"Current Phase": "Aktuelle Phase",
+"Phase Progress": "Phasenfortschritt",
+
+
+
+
+
+
+
+"Tracking": "Nachverfolgung (Tracking)",
+
+"Problem Statement": "Problembeschreibung (Problem Statement)",
+"Objective": "Ziel",
+"Scope": "Umfang",
+"Note (Define)": "Notiz (Define)",
+
+"Possible Causes": "Mögliche Ursachen (Possible Causes)",
+"Root Cause": "Grundursache (Root Cause)",
+"Root Cause Code": "Grundursachencode",
+"Note (Analyze)": "Notiz (Analyze)",
+
+"Action Taken": "Durchgeführte Maßnahme (Action Taken)",
+"Create Change Request": "Änderungsanforderung erstellen",
+"Note (Improve)": "Notiz (Improve)",
+
+"Control Summary": "Steuerungsübersicht (Control Summary)",
+"Note (Control)": "Notiz (Control)",
+
+
+
+"Documents": "Dokumente (Documents)",
+"Owning Group": "Besitzende Gruppe",
+"Document Class Name": "Dokumentenklassifizierungsname",
+
+"Expiration": "Ablauf (Expiration)",
+"Timeout Interval": "Timeout-Intervall",
+"Release Date": "Freigabedatum",
+"Expiration Date": "Ablaufdatum",
+"Days Remaining": "Verbleibende Tage",
+
+"Training Owner and Method": "Schulungsverantwortlicher und Methode",
+"Trainer": "Trainer",
+"Training Type": "Schulungstyp",
+
+"Classification Values": "Klassifizierungswerte",
 
 
 };
